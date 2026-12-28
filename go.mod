@@ -43,3 +43,5 @@ require (
 	gopkg.in/ini.v1 v1.66.2 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
+
+replace golang.org/x/crypto v0.9.0 => patch.socket.dev/gopatch/c6ae19ab-613e-4c31-b4d0-37c0b758e757 v0.9.0-socketpatch.1
